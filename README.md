@@ -1,0 +1,2 @@
+# AppleDeviceConnectionIssue
+中国苹果设备通过USB连接Windows不识别的问题排查记录
